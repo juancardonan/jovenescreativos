@@ -22,5 +22,5 @@ Este es mi primer proyecto utilizando Git.
 
 
 
-Juan Cardona
+Juan Esteban Cardona Nieto
 
